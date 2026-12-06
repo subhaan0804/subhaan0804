@@ -1,6 +1,6 @@
 ### Subhaan Shaikh
 
-Software developer at [DeepLogic AI](https://github.com/deeplogicai), building document-extraction pipelines and backend services in Python (FastAPI, Docker, Kubernetes). Computer Engineering student at VCET, Mumbai.
+Software developer at [DeepLogic AI](https://github.com/deeplogicai). Computer Engineering student at VCET, Mumbai.
 
 Full-stack when a project needs it: React and Node/Express on the front, FastAPI, PostgreSQL and MongoDB behind. Outside work I write Rust: Linux input drivers, concurrency, and measuring code before trying to make it faster.
 
