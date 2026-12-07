@@ -6,4 +6,4 @@ Full-stack when a project needs it: React and Node/Express on the front, FastAPI
 
 I build at hackathons regularly, often reaching the finals and the top 10.
 
-[Website](https://subhaan0804.github.io) · [LinkedIn](https://www.linkedin.com/in/subhaan-shaikh-38532b286/) · subhaan0804@gmail.com
+📧 [subhaan0804@gmail.com](mailto:subhaan0804@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/subhaan-shaikh-38532b286/) · 🌐 [Website](https://subhaan0804.github.io)
